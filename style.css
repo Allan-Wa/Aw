@@ -1,0 +1,32 @@
+.navbar{
+    background-color: blanchedalmond;
+    color: wheat;
+    padding: 0%;
+}
+.navbar-ul{
+    list-style-type: none;
+    padding: 0%;
+}
+.navbar-ul-items{
+    display: inline;
+    margin-right: 20px;
+    text-decoration: none;
+}
+button{
+    glow-color: red;
+    glow-spread: 5px;
+    glow-blur: 10px;
+    glow-color: red;
+    glow-offset-x: 0px;
+    glow-offset-y: 0px;
+    glow-opacity: 0.8;
+    background-color: red;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s, box-shadow 0.3s;
+    
+}
